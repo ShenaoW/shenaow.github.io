@@ -88,6 +88,7 @@
     - Quanchen Zou
     - Xiangzheng Zhang
     - Haoyu Wang
+  sort_key: 20261219
 - type: conference
   year: 2026
   title: 'MalTotal: Cost-Effective and Language-Agnostic Malicious Code Poisoning Detection for Millions of Repositories'
