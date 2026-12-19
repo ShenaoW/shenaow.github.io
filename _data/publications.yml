@@ -66,6 +66,30 @@
   sort_key: 20260508
 - type: conference
   year: 2026
+  title: 'AgentScan: Detecting Agentic Prompt Injection Chains in LLM Agent Programs'
+  venue: The 49th IEEE/ACM International Conference on Software Engineering (ICSE'27)
+  links:
+    - label: PDF
+      url:
+      class: pdf
+    - label: Repo
+      url:
+      class: repo
+  badges:
+    - CCF-A
+    - CORE-A*
+  selected: false
+  authors:
+    - Junjie He
+    - Shenao Wang
+    - Xinyi Hou
+    - Yanjie Zhao
+    - Zhao Liu
+    - Quanchen Zou
+    - Xiangzheng Zhang
+    - Haoyu Wang
+- type: conference
+  year: 2026
   title: 'MalTotal: Cost-Effective and Language-Agnostic Malicious Code Poisoning Detection for Millions of Repositories'
   venue: The 35th ACM International Conference on Software Testing and Analysis (ISSTA'26)
   links:
