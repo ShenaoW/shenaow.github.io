@@ -17,7 +17,7 @@ committee:
   - year: 2026
     roles:
       - venue: CCS'26
-        role: Artifact Evaluation Committee
+        role: AEC
         url: https://www.sigsac.org/ccs/CCS2026
       - venue: LLMSC'26@FSE
         role: Publicity & Web Chair
