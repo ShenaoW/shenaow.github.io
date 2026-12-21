@@ -7,12 +7,12 @@ committee:
       - venue: AIware'27
         role: PC
         url: https://2027.aiwareconf.org/track/aiware-2027-papers
-      - venue: LLMSC'27@ICSE
-        role: Publicity & Web Chair
-        url: https://llmsc.github.io/
       - venue: AGENT'27@ICSE
         role: PC
         url: https://conf.researchr.org/home/icse-2027/agent-2027
+      - venue: LLMSC'27@ICSE
+        role: Publicity & Web Chair
+        url: https://llmsc.github.io/
 
   - year: 2026
     roles:
