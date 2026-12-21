@@ -10,6 +10,9 @@ committee:
       - venue: MSR'27
         role: Program Committee
         url: https://2027.msrconf.org/track/msr-2027-technical-papers
+      - venue: AIware'27
+        role: Program Committee
+        url: https://2027.aiwareconf.org/track/aiware-2027-papers
 
   - year: 2026
     roles:
